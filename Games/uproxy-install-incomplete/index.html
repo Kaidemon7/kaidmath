@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- Popup displayed if the Chrome Ext is not installed. Contains just the
+ext-missing Polymer element. -->
+<html>
+
+<head>
+  <script src='bower/webcomponentsjs/webcomponents.min.js'></script>
+
+  <link rel='import' href='polymer/vulcanized.html'>
+  <link href='fonts/Roboto.css' rel='stylesheet' type='text/css'>
+
+  <style>
+  @font-face {
+    font-family: Roboto, sans-serif;
+  }
+  body {
+    display: block;
+    text-align: center;
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+    margin: 0px;
+  }
+  </style>
+</head>
+
+<body>
+  <!-- TODO: Remove dir attribute once the ext-missing element is translated. -->
+  <uproxy-ext-missing dir='ltr'></uproxy-ext-missing>
+</body>
+
+</html>
+
