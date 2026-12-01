@@ -1,0 +1,24 @@
+
+
+<!-- Ultimate Game Stash file--> 
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+
+
+<link rel="stylesheet"
+	href="_vendor/7bb424a4083818e80d68ac1862e3526eee6cf8ffd46ac92f423f66308f87a2a9.css">
+<script
+	src="_vendor/21dc7c5f2a29c51c1589a7e7a86023565209f109c9aa713d64e37df79a7b401e.js">
+</script>
+<script
+	src="_vendor/73f4816e2cf2b79cbc838af0dbe25d12757082baf7fdb6327b807ee59b0a1f69.js">
+</script>
+<script>
+	var gameInstance = UnityLoader.instantiate("gameContainer", "_vendor/73f4816e2cf2b79cbc838af0dbe25d12757082baf7fdb6327b807ee59b0a1f69.json", {onProgress: UnityProgress,Module:{onRuntimeInitialized: function() {UnityProgress(gameInstance, "complete")}}}); 
+</script>
+<script
+	src="">
+</script>
+<div class="webgl-content">
+	<div id="gameContainer" style="width: 100vw; height: 100vh"></div>
+</div>
