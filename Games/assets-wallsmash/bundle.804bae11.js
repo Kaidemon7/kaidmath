@@ -1622,7 +1622,7 @@
       o = r(i);
     n(19),
       o.default.initializeApp({
-        apiKey: "AIzaSyC575_7reOgsW_UQT3LRi2hZiX6LsQdu88",
+        apiKey: "GOOGLEKEY.REDACTED",
         authDomain: "cleverstaginc.firebaseapp.com",
         databaseURL: "https://cleverstaginc.firebaseio.com",
       });
